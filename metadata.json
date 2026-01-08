@@ -1,0 +1,8 @@
+{
+  "name": "Spring Falafel Cafeteria Landing Page",
+  "description": "A high-end, responsive landing page for Spring Falafel Cafeteria featuring a modern menu, smooth animations, and an AI-powered food recommender.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
